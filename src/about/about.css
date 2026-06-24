@@ -133,25 +133,6 @@ section h2 {
   color: #fff;
 }
 
-.contact {
-  margin: 0;
-  font-size: 14px;
-}
-
-.contact a {
-  color: var(--fg);
-  text-decoration: none;
-}
-
-.contact a:hover {
-  text-decoration: underline;
-}
-
-.dot {
-  margin: 0 8px;
-  color: var(--muted);
-}
-
 .foot {
   padding: 18px 28px;
   text-align: center;
