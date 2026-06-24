@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>html2markdown</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1 class="title">html2markdown</h1>
+      <p class="hint">Pick any element on the page and convert it to Markdown.</p>
+      <button id="select" class="primary" type="button">Select element</button>
+      <p id="error" class="error" role="alert" hidden></p>
+      <p class="about-row">
+        <a id="about-link" href="#">About &amp; developer</a>
+      </p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
